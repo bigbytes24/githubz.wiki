@@ -49,7 +49,7 @@ git add . && git commit -m" " && git push
 
 
 ==========================================
-SAMPLE
+SAMPLE (MAKE SURE YOU ARE IN YOUR PROJECT DIRECTORY)
 ======
 genki@Genki_Des MINGW64 ~
 
