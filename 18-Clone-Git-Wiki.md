@@ -1,4 +1,4 @@
-ow to clone and update github wiki
+# How to clone and update github wiki
 
 
 
